@@ -1,45 +1,72 @@
-# ✈️ Indian Flight Price Prediction System
+✈️ Indian Flight Price Prediction System
 
-# Indian Flight Price Prediction System
+An end-to-end machine learning project that predicts domestic flight ticket prices in India. It includes a trained regression model, a FastAPI backend, a Streamlit frontend, Docker containerization, and deployment on AWS EC2.
 
-The Indian Flight Price Prediction System is an end-to-end machine learning web application engineered to estimate domestic airfare fares across primary routes within India. Addressing complex market dynamics, booking intervals, seasonal trends, and route competition, the system delivers real-time airfare predictions derived from operational parameters such as carrier name, itinerary departure and arrival windows, intermediate stops, and ticket travel classes.
-The end-to-end architecture integrates data preprocessing, regression modeling, and a decoupled service design. The backend service is built using FastAPI and served via Uvicorn to handle asynchronous REST API inference calls, querying an optimized machine learning pipeline constructed with Scikit-learn, XGBoost, Pandas, and NumPy. On the client side, a responsive Streamlit web interface provides an intuitive portal for parameter entry and dynamic prediction rendering.
-The entire multi-tier stack is containerized using Docker and orchestrated via a unified entrypoint script managing both backend and frontend processes. The production container is hosted on an AWS EC2 instance running Ubuntu 26.04 LTS, configured with custom inbound network security rules allowing dedicated traffic on ports 8000 and 8501. The application ensures persistent deployment with automated recovery policies and supports seamless integration between client requests, API endpoints, and production machine learning models.
+🔗 Live Demo: https://tinyurl.com/prince-flight-app
 
----
+📌 Problem Statement
 
-## 📌 Project Overview
+Flight ticket prices change with airline, route, departure time, number of stops, class, and how early the ticket is booked. This project predicts the ticket price from these inputs so travellers can plan and compare better.
 
-Predicting airfare in India is challenging due to dynamic pricing, seasonal demand, route competition, and booking lead times. This application takes flight parameters (airline, departure/arrival schedules, stops, and travel class) and provides real-time ticket price predictions powered by an optimized machine learning model.
+📊 Dataset
+Source: Kaggle, Clean_Dataset.csv
+Domain: Indian domestic flights (6 major cities)
+Target: price
+Features:
+Feature	Description
+airline	Airline name
+flight	Flight code
+source_city	Departure city
+departure_time	Time slot of departure
+stops	Number of stops
+arrival_time	Time slot of arrival
+destination_city	Arrival city
+class	Economy / Business
+duration	Total travel time (hours)
+days_left	Days between booking and departure
 
----
+🧠 Approach
+EDA: price vs airline, class, stops, days_left, duration
+Preprocessing: encoding categorical features, scaling, sklearn Pipeline
+Modeling: trained and compared regression models (Linear Regression, Random Forest, XGBoost)
+Evaluation: R², MAE, RMSE
+Deployment: model served via FastAPI, UI in Streamlit, packaged with Docker, hosted on AWS EC2
 
-## 🛠️ Tech Stack & Architecture
+📈 Results
+Model	R²	MAE	RMSE
+Linear Regression	add	add	add
+Random Forest	add	add	add
+XGBoost	add	add	add
 
-- **Machine Learning & Data Processing:** Python 3.11, Scikit-learn, XGBoost, Pandas, NumPy, Joblib
-- **Backend API:** FastAPI, Uvicorn
-- **Frontend UI:** Streamlit
-- **Containerization:** Docker (Multi-service deployment orchestrated via entrypoint)
-- **Cloud Infrastructure:** AWS EC2 (Ubuntu 26.04 LTS)
+🛠️ Tech Stack
+Language: Python
+ML / Data: Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn
+Backend: FastAPI, Uvicorn
+Frontend: Streamlit
+DevOps: Docker, AWS EC2
 
----
+📁 Project Structure
+flight-price-prediction/
+├── data/
+│   └── Clean_Dataset.csv
+├── notebooks/
+│   └── eda_and_model.ipynb
+├── backend/
+│   ├── main.py            # FastAPI app
+│   └── model.pkl          # Trained pipeline
+├── frontend/
+│   └── app.py             # Streamlit app
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+└── README.md
 
-## 🏛️ System Architecture
+🔮 Future Improvements
+Hyperparameter tuning and cross-validation
+Add CI/CD with GitHub Actions
+Add price trend charts in the UI
+Use a domain name with HTTPS
 
-```text
-       User Request
-            │
-            ▼
-┌───────────────────────┐
-│   Streamlit Frontend  │  (Port 8501)
-└───────────┬───────────┘
-            │  REST API Calls
-            ▼
-┌───────────────────────┐
-│    FastAPI Backend    │  (Port 8000)
-└───────────┬───────────┘
-            │  Inference
-            ▼
-┌───────────────────────┐
-│   Trained ML Model    │  (my_model.pkl)
-└───────────────────────┘
+👤 Author
+
+Prince Raj Yadav Aspiring Data Analyst / Business Analyst | Jaipur, India
