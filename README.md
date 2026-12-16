@@ -25,24 +25,18 @@ duration	Total travel time (hours)
 days_left	Days between booking and departure
 
 🧠 Approach
-EDA: price vs airline, class, stops, days_left, duration
-Preprocessing: encoding categorical features, scaling, sklearn Pipeline
-Modeling: trained and compared regression models (Linear Regression, Random Forest, XGBoost)
-Evaluation: R², MAE, RMSE
-Deployment: model served via FastAPI, UI in Streamlit, packaged with Docker, hosted on AWS EC2
-
-📈 Results
-Model	R²	MAE	RMSE
-Linear Regression	add	add	add
-Random Forest	add	add	add
-XGBoost	add	add	add
+* EDA: price vs airline, class, stops, days_left, duration
+* Preprocessing: encoding categorical features, scaling, sklearn Pipeline
+* Modeling: trained and compared regression models (Linear Regression, Random Forest, XGBoost)
+* Evaluation: R², MAE, RMSE
+* Deployment: model served via FastAPI, UI in Streamlit, packaged with Docker, hosted on AWS EC2
 
 🛠️ Tech Stack
-Language: Python
-ML / Data: Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn
-Backend: FastAPI, Uvicorn
-Frontend: Streamlit
-DevOps: Docker, AWS EC2
+* Language: Python
+* ML / Data: Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn
+* Backend: FastAPI, Uvicorn
+* Frontend: Streamlit
+* DevOps: Docker, AWS EC2
 
 📁 Project Structure
 flight-price-prediction/
@@ -63,8 +57,8 @@ flight-price-prediction/
 🔮 Future Improvements
 * Hyperparameter tuning and cross-validation
 * Add CI/CD with GitHub Actions
-*Add price trend charts in the UI
-*Use a domain name with HTTPS
+* Add price trend charts in the UI
+* Use a domain name with HTTPS
 
 👤 Author
 
