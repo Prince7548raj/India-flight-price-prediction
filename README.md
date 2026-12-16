@@ -62,13 +62,9 @@ flight-price-prediction/
 
 🔮 Future Improvements
 Hyperparameter tuning and cross-validation
-
 Add CI/CD with GitHub Actions
-
 Add price trend charts in the UI
-
 Use a domain name with HTTPS
-
 
 👤 Author
 
