@@ -8,21 +8,21 @@ An end-to-end machine learning project that predicts domestic flight ticket pric
 Flight ticket prices change with airline, route, departure time, number of stops, class, and how early the ticket is booked. This project predicts the ticket price from these inputs so travellers can plan and compare better.
 
 📊 Dataset
-Source: Kaggle, Clean_Dataset.csv
-Domain: Indian domestic flights (6 major cities)
-Target: price
-Features:
-Feature	Description
-airline	Airline name
-flight	Flight code
-source_city	Departure city
-departure_time	Time slot of departure
-stops	Number of stops
-arrival_time	Time slot of arrival
-destination_city	Arrival city
-class	Economy / Business
-duration	Total travel time (hours)
-days_left	Days between booking and departure
+* Source: Kaggle, Clean_Dataset.csv
+* Domain: Indian domestic flights (6 major cities)
+* Target: price
+* Features:
+* Feature	Description
+* Airline	Airline name
+* flight	Flight code
+* source_city	Departure city
+* departure_time	Time slot of departure
+* stops	Number of stops
+* arrival_time	Time slot of arrival
+* destination_city	Arrival city
+* class	Economy / Business
+* duration	Total travel time (hours)
+* days_left	Days between booking and departure
 
 🧠 Approach
 * EDA: price vs airline, class, stops, days_left, duration
