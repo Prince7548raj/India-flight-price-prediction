@@ -5,7 +5,6 @@ An end-to-end machine learning project that predicts domestic flight ticket pric
 🔗 Live Demo: https://tinyurl.com/prince-flight-app
 
 📌 Problem Statement
-
 Flight ticket prices change with airline, route, departure time, number of stops, class, and how early the ticket is booked. This project predicts the ticket price from these inputs so travellers can plan and compare better.
 
 📊 Dataset
@@ -63,9 +62,13 @@ flight-price-prediction/
 
 🔮 Future Improvements
 Hyperparameter tuning and cross-validation
+
 Add CI/CD with GitHub Actions
+
 Add price trend charts in the UI
+
 Use a domain name with HTTPS
+
 
 👤 Author
 
